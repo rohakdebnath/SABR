@@ -50,7 +50,7 @@ To get started, clone the repository and install the required dependencies. It i
 
 ---
 
-## ⚡ Quick Start
+## Quick Start
 
 Using the library is straightforward. Here’s how to initialize the model and price a simple call option:
 
