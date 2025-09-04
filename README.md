@@ -17,17 +17,17 @@ This project implements the SABR model, an industry-standard tool that captures 
 
 ---
 
-## ✨ Key Features
+## Key Features
 
-* **📈 Analytical Pricing Engine**: Implements the full Hagan et al. approximation for fast and accurate implied volatility and option price calculations.
-* **🎯 Market Data Calibration**: Includes a robust calibrator to find the best-fit SABR parameters (`alpha`, `beta`, `rho`) that align the model with observed market prices.
-* **🎲 Monte Carlo Simulator**: Provides a flexible engine for simulating future paths of interest rates and their volatilities, useful for pricing complex exotic options.
-* **🏗️ Object-Oriented Design**: A clean, intuitive `SABRModel` class acts as a user-friendly API, encapsulating the model's complexity.
-* **✅ Unit Tested**: The mathematical core is verified with a suite of unit tests to ensure correctness and reliability.
+* ** Analytical Pricing Engine**: Implements the full Hagan et al. approximation for fast and accurate implied volatility and option price calculations.
+* ** Market Data Calibration**: Includes a robust calibrator to find the best-fit SABR parameters (`alpha`, `beta`, `rho`) that align the model with observed market prices.
+* ** Monte Carlo Simulator**: Provides a flexible engine for simulating future paths of interest rates and their volatilities, useful for pricing complex exotic options.
+* ** Object-Oriented Design**: A clean, intuitive `SABRModel` class acts as a user-friendly API, encapsulating the model's complexity.
+* ** Unit Tested**: The mathematical core is verified with a suite of unit tests to ensure correctness and reliability.
 
 ---
 
-## 🚀 Installation
+## Installation
 
 To get started, clone the repository and install the required dependencies. It is highly recommended to install the package in editable mode.
 
@@ -97,7 +97,7 @@ Generates thousands of possible future paths for the forward rate and its volati
 
 -----
 
-## ✅ Running Tests
+## Running Tests
 
 The project includes a suite of unit tests to verify the correctness of the mathematical core. To run the tests, navigate to the project's root directory and execute:
 
